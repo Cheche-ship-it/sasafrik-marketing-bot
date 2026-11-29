@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 4,
-  "title": "UX Friction Killers",
+  "day": 5,
+  "title": "The Mobile First Empire",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "A truly frictionless flow often means dismantling data silos, allowing seamless hand-offs between systems. It's less about the UI and more about the integrated architecture beneath it. 🤔 What's the biggest internal technical debt or integration challenge preventing your organization from achieving truly seamless user journeys?",
+  "facebook_comment_text": "Offline-first isn't just an interface; it's a fundamental architectural shift. Think robust data integrity, conflict resolution, and background sync that *feels* invisible. 💡 What's been your biggest hurdle ensuring seamless user experience when connectivity drops?",
   "error": null
 }
