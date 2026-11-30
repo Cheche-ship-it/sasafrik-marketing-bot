@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 6,
-  "title": "Recapture 80% of Your Time",
+  "day": 7,
+  "title": "Goodbye Manual Data Entry",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The true power of bespoke AI scripts isn't just speed, but bulletproof data integrity across disparate systems. Imagine custom API orchestration replacing brittle, error-prone manual exports/imports. It builds a resilient digital backbone. 🤔 What critical workflow in your business currently suffers most from data synchronization headaches?",
+  "facebook_comment_text": "It's not just about speed; it's about eliminating the hidden costs of *rework* from manual errors and interpreting complex, varying unstructured data sources. Building pipelines that intelligently normalize everything from email bodies to PDF tables requires serious ML-driven parsing. 🤔 What's the trickiest unstructured data format your team still struggles to digitize accurately?",
   "error": null
 }
