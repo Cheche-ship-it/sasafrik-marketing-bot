@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 7,
-  "title": "Goodbye Manual Data Entry",
+  "day": 8,
+  "title": "Legacy Systems Modernization",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "It's not just about speed; it's about eliminating the hidden costs of *rework* from manual errors and interpreting complex, varying unstructured data sources. Building pipelines that intelligently normalize everything from email bodies to PDF tables requires serious ML-driven parsing. 🤔 What's the trickiest unstructured data format your team still struggles to digitize accurately?",
+  "facebook_comment_text": "Think beyond just speed. API encapsulation is your strategic shortcut to integrating legacy data with modern microservices, enabling seamless cloud migrations, and fostering innovation without a full rewrite. 👇 What tactical challenge has prevented *your* team from modernizing until now?",
   "error": null
 }
