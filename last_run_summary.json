@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 8,
-  "title": "Legacy Systems Modernization",
+  "day": 9,
+  "title": "Intelligent Email Parsing",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Think beyond just speed. API encapsulation is your strategic shortcut to integrating legacy data with modern microservices, enabling seamless cloud migrations, and fostering innovation without a full rewrite. 👇 What tactical challenge has prevented *your* team from modernizing until now?",
+  "facebook_comment_text": "Many systems struggle with the sheer *variety* of attachments and vendor-specific formatting. Our AI's true power lies in learning those nuances, ensuring consistent, validated data extraction even from highly irregular documents. 👇 What's the trickiest email attachment or data format your team consistently battles, and how does it bottleneck your workflow?",
   "error": null
 }
