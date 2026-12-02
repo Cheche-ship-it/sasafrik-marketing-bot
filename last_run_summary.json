@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 9,
-  "title": "Intelligent Email Parsing",
+  "day": 10,
+  "title": "Automated Stock Audits",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Many systems struggle with the sheer *variety* of attachments and vendor-specific formatting. Our AI's true power lies in learning those nuances, ensuring consistent, validated data extraction even from highly irregular documents. 👇 What's the trickiest email attachment or data format your team consistently battles, and how does it bottleneck your workflow?",
+  "facebook_comment_text": "The silent killer in modern retail isn't just shrinkage—it's the latency between POS pings and ERP syncs during peak traffic. If your reconciliation batch jobs take hours, you're flying blind on safety stock. How is your team currently handling race conditions when high-velocity online and in-store orders hit the same inventory bucket simultaneously? 🤔",
   "error": null
 }
