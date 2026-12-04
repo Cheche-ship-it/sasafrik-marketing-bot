@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 13,
-  "title": "Multi-Currency Banking Layers",
+  "day": 14,
+  "title": "The WhatsApp Commerce Engine",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Behind every instant cross-border payout is a complex dance of liquidity management and ACH protocol mapping. When scaling across East Africa, relying on a single API gateway is a major bottleneck. True resilience requires dynamic routing between local wallets and regional clearing layers. How does your current stack handle unexpected downtime during peak settlement hours? 🤔",
+  "facebook_comment_text": "Building a slick UI doesn't matter if your drop-off rate spikes the second a user hits a password reset screen. True frictionless commerce happens natively where the chat already is. When you map database inventory directly to chat flows, checkout takes seconds instead of forms 💡 How is your current mobile funnel handling checkout friction right now? 👇",
   "error": null
 }
