@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 12,
-  "title": "Power of USSD & SMS",
+  "day": 13,
+  "title": "Multi-Currency Banking Layers",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Engineering reality: relying solely on mobile data cuts off a massive segment of cash-ready buyers. Bridging legacy telecoms with modern web APIs creates instant fault tolerance. How is your current stack handling intermittent connectivity? 🤔",
+  "facebook_comment_text": "Behind every instant cross-border payout is a complex dance of liquidity management and ACH protocol mapping. When scaling across East Africa, relying on a single API gateway is a major bottleneck. True resilience requires dynamic routing between local wallets and regional clearing layers. How does your current stack handle unexpected downtime during peak settlement hours? 🤔",
   "error": null
 }
