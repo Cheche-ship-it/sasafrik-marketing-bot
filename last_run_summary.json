@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 14,
-  "title": "The WhatsApp Commerce Engine",
+  "day": 15,
+  "title": "Real-Time B2B Ledger Sync",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Building a slick UI doesn't matter if your drop-off rate spikes the second a user hits a password reset screen. True frictionless commerce happens natively where the chat already is. When you map database inventory directly to chat flows, checkout takes seconds instead of forms 💡 How is your current mobile funnel handling checkout friction right now? 👇",
+  "facebook_comment_text": "Chasing end-of-month PDF statements and manually cross-checking mismatched timestamps is a silent killer for engineering velocity and audit readiness. Moving to event-driven reconciliation shifts your team from reactive firefighting to proactive risk management. How is your finance ops team currently handling high-volume transaction discrepancies without breaking production flow? 👇",
   "error": null
 }
