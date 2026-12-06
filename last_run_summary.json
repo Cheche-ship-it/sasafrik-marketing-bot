@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 17,
-  "title": "What is FinOps?",
+  "day": 18,
+  "title": "The Database Disaster Test",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The hidden budget killer isn't always over-provisioning; it’s ignoring idle database connections and orphaned storage volumes bleeding cash overnight. True automation means your infrastructure sleeps as deeply as your users do. 💡 What is the single biggest cloud expense currently surprising your engineering team each month?",
+  "facebook_comment_text": "Most teams test backups, but rarely test the actual restore under pressure. If your recovery runbook takes hours of manual intervention, your RTO metric is just a guess. 💡 When was the last time your engineering crew ran a blind disaster recovery drill from scratch? 👇",
   "error": null
 }
