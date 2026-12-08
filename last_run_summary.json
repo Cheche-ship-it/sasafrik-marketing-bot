@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 20,
-  "title": "The Security Shield Architecture",
+  "day": 21,
+  "title": "Hands-Free Marketing Engine",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Firewalls and encryption are vital, but zero-trust segmentation is where true resilience begins—assuming breach at the perimeter stops lateral movement fast. When was the last time your team audited internal access paths? 🤔",
+  "facebook_comment_text": "Most teams build lead gen backward—funneling traffic before fixing the data leaks. The secret is treating your CRM intake like an API payload: validate early, enrich instantly, and drop dead-weight leads before they ever hit a rep's queue. 💡 What's the biggest bottleneck currently breaking your inbound pipeline data flow? 👇",
   "error": null
 }
