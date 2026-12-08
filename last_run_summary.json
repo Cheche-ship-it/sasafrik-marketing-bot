@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 19,
-  "title": "Containerized Scale",
+  "day": 20,
+  "title": "The Security Shield Architecture",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Moving to microservices isn't just about splitting code ; it's about shifting how your database handles sudden traffic spikes without blowing up your cloud bill. 💡 How are you currently managing data consistency across your distributed clusters when traffic surges unexpectedly? 👇",
+  "facebook_comment_text": "Firewalls and encryption are vital, but zero-trust segmentation is where true resilience begins—assuming breach at the perimeter stops lateral movement fast. When was the last time your team audited internal access paths? 🤔",
   "error": null
 }
