@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 22,
-  "title": "Automated Content Funnels",
+  "day": 23,
+  "title": "Dynamic Email Retargeting",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The real engineering bottleneck isn't the API triggers—it’s getting historical data models clean enough to actually predict what format converts. Garbage in means automated chaos out at scale. How are you currently auditing your past engagement data before letting logic engines take the wheel? 🤔",
+  "facebook_comment_text": "Most teams waste budget retargeting broad segments on social instead of syncing first-party behavior data directly to their CRM triggers. The real engineering lift is mapping exact browsing context—like feature focus and scroll depth—straight into dynamic merge tags so the first email feels like a natural continuation, not an ad. 💡 How are you currently preventing high-intent traffic from...",
   "error": null
 }
