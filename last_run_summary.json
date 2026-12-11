@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 26,
-  "title": "The B2B Redesign Rule",
+  "day": 27,
+  "title": "Making Complex Effortless",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Most leadership teams don't realize that slow page loads and clunky UX act as silent trust killers before a prospect even reads your value prop. Technical debt directly impacts your brand equity. When was the last time you audited your enterprise stack for conversion friction? 👇",
+  "facebook_comment_text": "Behind every \"simple\" swipe is a massive web of asynchronous syncs and offline-first queueing. The hardest part of mobile dev isn't the UI—it' s making heavy backend queries feel instant on spotty warehouse Wi-Fi. What’s your biggest bottleneck when trying to speed up legacy database calls on the shop floor? 👇",
   "error": null
 }
