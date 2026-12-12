@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 28,
-  "title": "The Zero Tech Debt Mandate",
+  "day": 29,
+  "title": "Unified Operations Control",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Technical debt is a silent killer for product roadmaps. When teams rush to ship spaghetti code just to hit a deadline, they're really just financing a massive compounding interest rate paid in future bugs and blocked features. Refactoring shouldn't be a luxury afterthought. How is your current engineering team balancing rapid feature delivery with architectural health? 🤔",
+  "facebook_comment_text": "Behind every \"simple\" checkout click are usually three silent API failures and a spreadsheet holding the month's revenue together with hope. Bridging those legacy gaps at the data layer changes everything. What’s the one tool in your current tech stack that stubbornly refuses to sync with the rest? 🤔",
   "error": null
 }
