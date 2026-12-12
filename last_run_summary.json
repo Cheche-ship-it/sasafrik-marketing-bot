@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 27,
-  "title": "Making Complex Effortless",
+  "day": 28,
+  "title": "The Zero Tech Debt Mandate",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Behind every \"simple\" swipe is a massive web of asynchronous syncs and offline-first queueing. The hardest part of mobile dev isn't the UI—it' s making heavy backend queries feel instant on spotty warehouse Wi-Fi. What’s your biggest bottleneck when trying to speed up legacy database calls on the shop floor? 👇",
+  "facebook_comment_text": "Technical debt is a silent killer for product roadmaps. When teams rush to ship spaghetti code just to hit a deadline, they're really just financing a massive compounding interest rate paid in future bugs and blocked features. Refactoring shouldn't be a luxury afterthought. How is your current engineering team balancing rapid feature delivery with architectural health? 🤔",
   "error": null
 }
