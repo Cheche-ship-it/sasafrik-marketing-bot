@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 29,
-  "title": "Unified Operations Control",
+  "day": 30,
+  "title": "Engineered for Global Scale",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Behind every \"simple\" checkout click are usually three silent API failures and a spreadsheet holding the month's revenue together with hope. Bridging those legacy gaps at the data layer changes everything. What’s the one tool in your current tech stack that stubbornly refuses to sync with the rest? 🤔",
+  "facebook_comment_text": "True global scale isn’t just about adding more servers—it’s architecting for zero downtime when traffic spikes unpredictably. Decoupling microservices early saves massive refactoring pain later. What is the biggest architectural bottleneck your team is currently facing as you grow? 🤔",
   "error": null
 }
