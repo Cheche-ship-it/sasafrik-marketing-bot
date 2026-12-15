@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 2,
-  "title": "The Network Reality Check",
+  "day": 3,
+  "title": "MVP Journey to Millions",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Heavy payload animations and auto-playing media destroy retention when 3G fluctuates in dense urban transit. Engineering for Africa means shifting from reactive state management to aggressive local caching before writing a single line of backend logic. 💡 How is your product team currently measuring app performance during sudden network drops? 👇",
+  "facebook_comment_text": "Scaling past 100k users usually breaks your monolith long before hitting that first million. The secret is decoupling your stateful services early while keeping CI/CD pipelines ruthless. What’s the biggest bottleneck your team hit when moving from MVP to enterprise stability? 👇",
   "error": null
 }
