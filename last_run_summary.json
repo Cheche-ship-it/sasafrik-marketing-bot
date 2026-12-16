@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 5,
-  "title": "The Mobile First Empire",
+  "day": 6,
+  "title": "Recapture 80% of Your Time",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Building for East Africa means designing for intermittent connectivity, not ideal 5G. If your app breaks the moment the network drops, you are losing half your transactions. How does your current system handle sudden network drops in the field? 🤔",
+  "facebook_comment_text": "Behind every stuck invoice is usually an API rate limit or legacy database locking up. When you replace fragile UI click-paths with direct backend micro-scripts, errors drop instantly. 💡 What is the most frustrating manual data-entry bottleneck your team is still dealing with today? 👇",
   "error": null
 }
