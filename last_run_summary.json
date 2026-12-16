@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 4,
-  "title": "UX Friction Killers",
+  "day": 5,
+  "title": "The Mobile First Empire",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Engineering reality check: shaving off fields isn't enough if your form state management triggers hidden re-renders on every keystroke. Latency kills enterprise intent just as fast as bad UI. What’s the single most annoying bottleneck you’ve run into in your current checkout flow? 🤔",
+  "facebook_comment_text": "Building for East Africa means designing for intermittent connectivity, not ideal 5G. If your app breaks the moment the network drops, you are losing half your transactions. How does your current system handle sudden network drops in the field? 🤔",
   "error": null
 }
