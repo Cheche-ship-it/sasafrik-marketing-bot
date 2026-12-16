@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 6,
-  "title": "Recapture 80% of Your Time",
+  "day": 7,
+  "title": "Goodbye Manual Data Entry",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Behind every stuck invoice is usually an API rate limit or legacy database locking up. When you replace fragile UI click-paths with direct backend micro-scripts, errors drop instantly. 💡 What is the most frustrating manual data-entry bottleneck your team is still dealing with today? 👇",
+  "facebook_comment_text": "The real hidden cost isn't just the labor hours—it’s the silent downstream errors caused by fat-finger syndrome during peak processing windows. When exception-handling logic isn't built into your OCR and parsing layers, your clean data arrays quickly become corrupted at the source. How does your team currently audit inbound PDFs for parsing anomalies before they hit production? 👇",
   "error": null
 }
