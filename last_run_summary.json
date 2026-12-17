@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 7,
-  "title": "Goodbye Manual Data Entry",
+  "day": 8,
+  "title": "Legacy Systems Modernization",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The real hidden cost isn't just the labor hours—it’s the silent downstream errors caused by fat-finger syndrome during peak processing windows. When exception-handling logic isn't built into your OCR and parsing layers, your clean data arrays quickly become corrupted at the source. How does your team currently audit inbound PDFs for parsing anomalies before they hit production? 👇",
+  "facebook_comment_text": "Rewriting from scratch often introduces silent technical debt and operational risk. Smart teams use the strangler fig pattern via API wrappers to modernize incrementally without breaking core business logic. How is your team currently balancing technical debt with new feature delivery? 💡",
   "error": null
 }
