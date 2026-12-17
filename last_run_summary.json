@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 8,
-  "title": "Legacy Systems Modernization",
+  "day": 9,
+  "title": "Intelligent Email Parsing",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Rewriting from scratch often introduces silent technical debt and operational risk. Smart teams use the strangler fig pattern via API wrappers to modernize incrementally without breaking core business logic. How is your team currently balancing technical debt with new feature delivery? 💡",
+  "facebook_comment_text": "The real bottleneck isn't just reading the emails; it's handling the messy edge cases like scanned PDFs with wonky tables or vague vendor formats that break rigid legacy parsers. 💡 How is your team currently catching those weird formatting exceptions before they corrupt your downstream CRM data? 👇",
   "error": null
 }
