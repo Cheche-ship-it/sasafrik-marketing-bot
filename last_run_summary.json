@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 10,
-  "title": "Automated Stock Audits",
+  "day": 11,
+  "title": "The Localization Bridge",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The real killer isn’t just bad data—it’s the silent lag between point-of-sale pings and ERP syncs during peak traffic. If your edge nodes go offline, local caching can save you, but resolving conflict states without breaking ledger integrity gets messy fast. How does your current architecture handle offline reconciliation when connectivity drops mid-shift? 👇",
+  "facebook_comment_text": "Relying on generic global APIs for local transactions is a silent bottleneck. True resilience means handling intermittent telco drops gracefully without losing webhook states. 💡 How is your engineering team currently handling M-Pesa timeout retries and duplicate webhook payloads in high-volume production? 👇",
   "error": null
 }
