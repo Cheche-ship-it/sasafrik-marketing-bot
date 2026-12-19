@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 12,
-  "title": "Power of USSD & SMS",
+  "day": 13,
+  "title": "Multi-Currency Banking Layers",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Engineering reality check: modern architecture often forgets the billions offline. Bridging legacy telecom protocols with cloud logic isn't just about fallback—it’s about session state management when connections drop mid-transaction. How does your current system handle session timeouts for users on unstable networks? 🤔",
+  "facebook_comment_text": "Bridging ACHs and wallets isn't just about API handshakes—it requires navigating fragmented regional liquidity pools in real time. Latency spikes can kill cross-border collections before they even hit the ledger. How is your engineering team currently handling currency settlement delays across East African corridors? 🤔",
   "error": null
 }
