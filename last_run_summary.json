@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 14,
-  "title": "The WhatsApp Commerce Engine",
+  "day": 15,
+  "title": "Real-Time B2B Ledger Sync",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Building chat funnels is easy; designing state machines that handle messy human typos, multi-item cart updates, and drop-offs mid-checkout without breaking is where the real engineering challenge lies. How does your team currently handle session state drops when a customer stops replying halfway through an order? 👇",
+  "facebook_comment_text": "The real engineering bottleneck isn't the API handshake—it's handling webhook retries and out-of-order ledger events without dropping consistency. When downstream bookkeeping layers fail to lock, your reconciliation pipeline is just guessing. How does your current architecture handle state drift when mobile merchant feeds drop mid-sync? 🤔",
   "error": null
 }
