@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 13,
-  "title": "Multi-Currency Banking Layers",
+  "day": 14,
+  "title": "The WhatsApp Commerce Engine",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Bridging ACHs and wallets isn't just about API handshakes—it requires navigating fragmented regional liquidity pools in real time. Latency spikes can kill cross-border collections before they even hit the ledger. How is your engineering team currently handling currency settlement delays across East African corridors? 🤔",
+  "facebook_comment_text": "Building chat funnels is easy; designing state machines that handle messy human typos, multi-item cart updates, and drop-offs mid-checkout without breaking is where the real engineering challenge lies. How does your team currently handle session state drops when a customer stops replying halfway through an order? 👇",
   "error": null
 }
