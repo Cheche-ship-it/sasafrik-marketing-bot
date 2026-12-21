@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 15,
-  "title": "Real-Time B2B Ledger Sync",
+  "day": 16,
+  "title": "100% Uptime Guarantee",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The real engineering bottleneck isn't the API handshake—it's handling webhook retries and out-of-order ledger events without dropping consistency. When downstream bookkeeping layers fail to lock, your reconciliation pipeline is just guessing. How does your current architecture handle state drift when mobile merchant feeds drop mid-sync? 🤔",
+  "facebook_comment_text": "Most teams plan for expected growth, but real stress-testing happens when traffic surges 500% in seconds without auto-scaling triggers failing. Zero-trust isolation at the container level stops lateral movement if a node drops. How does your current monitoring stack alert you before a spike takes down your primary region? 👇",
   "error": null
 }
