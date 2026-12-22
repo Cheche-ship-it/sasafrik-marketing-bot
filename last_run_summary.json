@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 17,
-  "title": "What is FinOps?",
+  "day": 18,
+  "title": "The Database Disaster Test",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The hardest part isn't scaling down to zero—it's handling the cold-start latency when the first morning user hits your API. Modern serverless architecture helps, but traditional container workloads still need smart predictive routing to avoid dropped requests. How does your engineering team currently balance aggressive cloud cost-cutting with maintaining instant performance during traffic...",
+  "facebook_comment_text": "An untested backup is just a digital prayer. True disaster recovery requires automated chaos engineering to periodically stress-test restoration pipelines against real-world corruption. When was the last time you actually simulated a catastrophic wipe on your live staging environment? 👇",
   "error": null
 }
