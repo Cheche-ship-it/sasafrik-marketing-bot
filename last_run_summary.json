@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 18,
-  "title": "The Database Disaster Test",
+  "day": 19,
+  "title": "Containerized Scale",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "An untested backup is just a digital prayer. True disaster recovery requires automated chaos engineering to periodically stress-test restoration pipelines against real-world corruption. When was the last time you actually simulated a catastrophic wipe on your live staging environment? 👇",
+  "facebook_comment_text": "Breaking up a monolith isn't just about code—it's managing database state and zero-downtime deployments without breaking user sessions. 💡 How is your engineering team currently handling distributed logging and data consistency across microservices? 👇",
   "error": null
 }
