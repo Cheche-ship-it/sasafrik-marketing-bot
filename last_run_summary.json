@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 20,
-  "title": "The Security Shield Architecture",
+  "day": 21,
+  "title": "Hands-Free Marketing Engine",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Beyond perimeter firewalls, true resilience demands zero-trust micro-segmentation so a single breached endpoint never exposes your core database. Plus, aligning encryption keys directly with ODPC guidelines keeps compliance seamless during audits 💡 When was the last time your team ran a full vulnerability audit on legacy ports? 🤔",
+  "facebook_comment_text": "The real bottleneck isn’t creating the content; it’s mapping the metadata so your CRM actually knows *intent* before the first call drops. Most pipelines leak leads right at the transition from discovery log to human handoff. What’s your current drop-off rate between automated capture and booked discovery? 🤔",
   "error": null
 }
