@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 19,
-  "title": "Containerized Scale",
+  "day": 20,
+  "title": "The Security Shield Architecture",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Breaking up a monolith isn't just about code—it's managing database state and zero-downtime deployments without breaking user sessions. 💡 How is your engineering team currently handling distributed logging and data consistency across microservices? 👇",
+  "facebook_comment_text": "Beyond perimeter firewalls, true resilience demands zero-trust micro-segmentation so a single breached endpoint never exposes your core database. Plus, aligning encryption keys directly with ODPC guidelines keeps compliance seamless during audits 💡 When was the last time your team ran a full vulnerability audit on legacy ports? 🤔",
   "error": null
 }
