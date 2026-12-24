@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 21,
-  "title": "Hands-Free Marketing Engine",
+  "day": 22,
+  "title": "Automated Content Funnels",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The real bottleneck isn’t creating the content; it’s mapping the metadata so your CRM actually knows *intent* before the first call drops. Most pipelines leak leads right at the transition from discovery log to human handoff. What’s your current drop-off rate between automated capture and booked discovery? 🤔",
+  "facebook_comment_text": "Behind every dynamic trigger is messy legacy data. The real engineering hurdle isn't building the multi-channel pipeline—it's normalizing your historical engagement schemas so the AI doesn't amplify bad patterns. How are you auditing your baseline data before automating? 🤔",
   "error": null
 }
