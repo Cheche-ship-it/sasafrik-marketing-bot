@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 28,
-  "title": "The Zero Tech Debt Mandate",
+  "day": 29,
+  "title": "Unified Operations Control",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Shortcuts in sprint one always turn into architectural debt by quarter four. When teams skip rigorous integration suites to chase quick ship dates, they just trade feature velocity for emergency refactoring later. 💡 What is the oldest legacy workaround still secretly holding your core systems back right now? 👇",
+  "facebook_comment_text": "Every API mismatch or delayed webhook sync between your POS and accounting layer silently bleeds revenue before month-end reconciliation even begins. Patching those data silos with custom scripts always breaks under scale. 🤔 What’s currently your biggest operational bottleneck when trying to sync your inventory with real-time sales data?",
   "error": null
 }
