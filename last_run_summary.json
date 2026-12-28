@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 29,
-  "title": "Unified Operations Control",
+  "day": 30,
+  "title": "Engineered for Global Scale",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Every API mismatch or delayed webhook sync between your POS and accounting layer silently bleeds revenue before month-end reconciliation even begins. Patching those data silos with custom scripts always breaks under scale. 🤔 What’s currently your biggest operational bottleneck when trying to sync your inventory with real-time sales data?",
+  "facebook_comment_text": "Engineering for millions of transactions isn't just about throwing more servers at the problem; it requires ruthless database optimization and resilient microservices from day one. When traffic spikes unexpectedly, legacy architectures usually crack under the pressure. 💡 What’s the biggest performance bottleneck your team has faced while scaling your backend infrastructure? 🤔",
   "error": null
 }
