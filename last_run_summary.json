@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 1,
-  "title": "Aesthetics vs. Revenue Call",
+  "day": 2,
+  "title": "The Network Reality Check",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Pretty animations mean nothing when a 3G network drop kills the session mid-checkout. On the continent, micro-optimizing payload sizes and designing resilient state management are what actually protect your bottom line. Where is your user journey currently bleeding the most revenue? 🤔",
+  "facebook_comment_text": "Heavy server-side rendering often breaks completely when 3G drops to Edge. The secret isn't just compressing assets; it’s aggressively caching critical states locally so the UI never leaves users hanging during a timeout. How does your current deployment handle sudden packet loss in low-connectivity zones? 🤔",
   "error": null
 }
