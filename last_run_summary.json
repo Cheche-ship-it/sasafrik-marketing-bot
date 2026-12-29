@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 2,
-  "title": "The Network Reality Check",
+  "day": 3,
+  "title": "MVP Journey to Millions",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Heavy server-side rendering often breaks completely when 3G drops to Edge. The secret isn't just compressing assets; it’s aggressively caching critical states locally so the UI never leaves users hanging during a timeout. How does your current deployment handle sudden packet loss in low-connectivity zones? 🤔",
+  "facebook_comment_text": "Scaling from an MVP to millions isn't just about throwing more cloud servers at the problem; it requires decoupling your core microservices before the database bottlenecks hit. 💡 What was the hardest architectural pivot your team had to make during hypergrowth?",
   "error": null
 }
