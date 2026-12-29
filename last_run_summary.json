@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 30,
-  "title": "Engineered for Global Scale",
+  "day": 1,
+  "title": "Aesthetics vs. Revenue Call",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Engineering for millions of transactions isn't just about throwing more servers at the problem; it requires ruthless database optimization and resilient microservices from day one. When traffic spikes unexpectedly, legacy architectures usually crack under the pressure. 💡 What’s the biggest performance bottleneck your team has faced while scaling your backend infrastructure? 🤔",
+  "facebook_comment_text": "Pretty animations mean nothing when a 3G network drop kills the session mid-checkout. On the continent, micro-optimizing payload sizes and designing resilient state management are what actually protect your bottom line. Where is your user journey currently bleeding the most revenue? 🤔",
   "error": null
 }
