@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 4,
-  "title": "UX Friction Killers",
+  "day": 5,
+  "title": "The Mobile First Empire",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Engineering reality check: shaving off fields isn't enough if your state management breaks on mobile autofill. Real friction lives in invisible backend latency and redundant validation calls. 💡 What is the single most frustrating bottleneck you've encountered in your current checkout flow? 👇",
+  "facebook_comment_text": "The real engineering hurdle isn’t just shrinking screens—it’s surviving dropped 4G in transit and patchy rural coverage without losing transaction integrity. If your field teams can’t log sales or sync data seamlessly offline, you ’re losing half your market before lunch. How is your current architecture handling intermittent connectivity? 🤔",
   "error": null
 }
