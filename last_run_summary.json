@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 5,
-  "title": "The Mobile First Empire",
+  "day": 6,
+  "title": "Recapture 80% of Your Time",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "The real engineering hurdle isn’t just shrinking screens—it’s surviving dropped 4G in transit and patchy rural coverage without losing transaction integrity. If your field teams can’t log sales or sync data seamlessly offline, you ’re losing half your market before lunch. How is your current architecture handling intermittent connectivity? 🤔",
+  "facebook_comment_text": "The real bottleneck isn't getting leadership to buy in; it’s mapping out the messy legacy logic before writing the script. If your API endpoints are undocumented, AI is just speeding up chaos. What is the one backend process your team dreads touching most? 👇",
   "error": null
 }
