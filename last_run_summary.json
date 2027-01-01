@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 7,
-  "title": "Goodbye Manual Data Entry",
+  "day": 8,
+  "title": "Legacy Systems Modernization",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Behind every manual copy-paste task is usually a fragile legacy system holding things together with duct tape. The secret isn't just scraping the PDF, it’s building fault-tolerant validation schemas that catch missing edge cases before bad data hits your core DB. 💡 Which document type still breaks your team's workflow the most? 👇",
+  "facebook_comment_text": "Completely rewriting a monolithic backend often introduces months of unexpected downtime and risk. Instead, wrapping core business logic in lightweight microservice wrappers lets you ship new features instantly while keeping stable core data safe. 💡 What is the oldest system still running critical operations in your stack right now?",
   "error": null
 }
