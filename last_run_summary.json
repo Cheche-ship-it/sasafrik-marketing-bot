@@ -1,9 +1,9 @@
 {
   "mode": "REELS",
-  "day": 9,
-  "title": "Intelligent Email Parsing",
+  "day": 10,
+  "title": "Automated Stock Audits",
   "facebook_upload": true,
   "facebook_comment_posted": true,
-  "facebook_comment_text": "Most teams underestimate the edge cases—like messy PDF layouts or scanned vendor invoices that break standard OCR. The secret is layering deterministic validation rules *after* the LLM extraction pass to catch anomalies before they hit your CRM. What’s the weirdest formatting error your current pipeline keeps tripping over? 🤔",
+  "facebook_comment_text": "Real-time sync breaks the moment network partitions hit remote fulfillment nodes. The engineering secret isn't just constant polling, but conflict-free replicated data types that handle offline edge states gracefully. 💡 How does your current infrastructure handle reconciliation when a remote hub goes dark mid-transaction? 🤔",
   "error": null
 }
